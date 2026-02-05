@@ -1,0 +1,5 @@
+# Ignore dataset and virtual environment folders
+dataset/
+.venv/
+__pycache__/
+result/
